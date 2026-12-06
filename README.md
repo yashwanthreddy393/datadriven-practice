@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_river_9370), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-11-06 |
+| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-06 |
 
 <!-- datadriven:index:end -->
 
